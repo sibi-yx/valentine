@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Question Page -->
+    <div id="question-page" class="page active">
+        <div class="container">
+            <h1 class="title">Will You Be My Valentine?</h1>
+            
+            <div class="cat-container">
+                <img src="cat.png" alt="Cat with Bouquet" class="cat-image">
+            </div>
+            
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn yes-btn">Yes! 💕</button>
+                <button id="no-btn" class="btn no-btn">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Animation Page -->
+    <div id="celebration-page" class="page">
+        <div class="celebration-container">
+            <div class="love-burst">
+                <div class="big-heart">💕</div>
+                <h1 class="celebration-text">Yay! 🎉</h1>
+                <p class="celebration-subtext">I knew you'd say yes!</p>
+                <div class="hearts-explosion">
+                    <span class="explosion-heart">❤️</span>
+                    <span class="explosion-heart">💖</span>
+                    <span class="explosion-heart">💕</span>
+                    <span class="explosion-heart">💗</span>
+                    <span class="explosion-heart">💓</span>
+                    <span class="explosion-heart">💝</span>
+                    <span class="explosion-heart">💘</span>
+                    <span class="explosion-heart">💞</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Boxes Page -->
+    <div id="gift-page" class="page">
+        <div class="container">
+            <h1 class="title gifts-title">Choose Your Gift 🎁</h1>
+            
+            <div class="gifts-container">
+                <!-- Gift Box 1 -->
+                <div class="gift-box" data-gift="1">
+                    <img src="gift2.jpg" alt="Gift Box 1" class="gift-box-image">
+                    <p class="gift-number">Gift 1</p>
+                </div>
+
+                <!-- Gift Box 2 -->
+                <div class="gift-box" data-gift="2">
+                    <img src="gift3.jpg" alt="Gift Box 2" class="gift-box-image">
+                    <p class="gift-number">Gift 2</p>
+                </div>
+
+                <!-- Gift Box 3 -->
+                <div class="gift-box" data-gift="3">
+                    <img src="gift2.jpg" alt="Gift Box 3" class="gift-box-image">
+                    <p class="gift-number">Gift 3</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Content Modals -->
+    <div id="modal-1" class="modal">
+        <div class="modal-content">
+            <span class="close" data-modal="1">&times;</span>
+            <div class="gift-content">
+                <h2>A Love Letter Just For You 💌</h2>
+                <div class="photo-frame">
+                    <img src="surprise1.jpg" alt="Our Memory" class="gift-photo">
+                    <p class="photo-caption"></p>
+                </div>
+                <p class="love-paragraph">
+                    From the moment I met you, my world became brighter and more beautiful. 
+                    Every day with you feels like a dream come true. Your smile lights up my 
+                    darkest days, and your laughter is the melody that plays in my heart. You 
+                    make me believe in magic, in destiny, and in forever. Thank you for being 
+                    the most amazing person in my life. I cherish every moment we spend together, 
+                    and I promise to love you more with each passing day. You are my today and 
+                    all of my tomorrows. ❤️
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-2" class="modal">
+        <div class="modal-content">
+            <span class="close" data-modal="2">&times;</span>
+            <div class="gift-content">
+                <h2>You Make My Heart Skip a Beat 💓</h2>
+                <div class="photo-frame">
+                    <img src="surprise2.jpg" alt="Our Memory" class="gift-photo">
+                    <p class="photo-caption"></p>
+                </div>
+                <p class="love-paragraph">
+                    You are the reason I wake up with a smile every morning. Your kindness, 
+                    your warmth, and your beautiful soul captivate me in ways words can't express. 
+                    When I'm with you, time stands still, and when we're apart, every second feels 
+                    like an eternity. You've shown me what true love means - it's in the little 
+                    things, the quiet moments, the way you understand me without words. You are my 
+                    safe haven, my adventure, my home. I promise to stand by your side through 
+                    every season of life, celebrating your joys and comforting your sorrows. 
+                    Forever yours. 💕
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-3" class="modal">
+        <div class="modal-content">
+            <span class="close" data-modal="3">&times;</span>
+            <div class="gift-content">
+                <h2>My Forever Valentine 🌹</h2>
+                <div class="photo-frame">
+                    <img src="surprise3.jpg" alt="Our Memory" class="gift-photo">
+                    <p class="photo-caption"></p>
+                </div>
+                <p class="love-paragraph">
+                    Love is not just a word when I'm with you - it's everything I feel, everything 
+                    I am. You've touched my heart in ways I never knew possible. Every laugh we share, 
+                    every conversation we have, every moment in your presence is a treasure I hold dear. 
+                    You inspire me to be better, to dream bigger, to love deeper. Your presence in my 
+                    life is the greatest gift I could ever receive. I look forward to creating countless 
+                    more memories with you, to growing old together, to loving you through all of life's 
+                    beautiful chaos. You are my person, my soulmate, my everything. Happy Valentine's Day, 
+                    my love! 💖
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="romantic bgm.mp3" type="audio/mpeg">
+    </audio>
+    
+    <button id="music-toggle" class="music-toggle">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
